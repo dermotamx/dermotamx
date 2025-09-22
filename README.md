@@ -15,9 +15,10 @@ Hi, I'm **Dermot**, an audio developer learning **JS** and **HTML/CSS**. I creat
 
 # 💡 Projects
 
-- [**Urban Mix**](https://urbanmixradio.com) - The official radio of FlashbackFA.
-- [**Discord Community**](https://discord.gg/z4phSkEzTf) - Join for discussions !
-- [**HeatMusic**](https://github.com/dermotamx/Heatmusic) - A preset for Omnia 9ptn
+- [**Urban Mix**](https://urbanmixradio.com) - The official radio of FlashbackFA
+- [**Discord Community**](https://discord.gg/z4phSkEzTf) - Join for discussions
+- [**HeatMusic**](https://github.com/dermotamx/Heatmusic) - A preset for Omnia 9ptn 
+- [**OWO-PANEL**](https://github.com/dermotamx/owo-panel) - A web panel to deploy shoutcasts easily and quickly on pterodactyl
 
 
 
