@@ -11,7 +11,7 @@ Hi, I'm **Thomas**, an audio developer learning **JS** and **HTML/CSS**. I creat
 
 ## 📬 How to Contact Me
 
-- 📧 Email: [contact@dermot.fr ](mailto:contact@dermot.fr)
+- 📧 Email: [hello@thomasdt.fr ](mailto:hello@thomasdt.fr)
 
 # 💡 Projects
 
