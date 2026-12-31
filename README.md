@@ -86,7 +86,4 @@ I do broadcast support at **IP Studio** and run **QoniQ FX** on the side. I make
 ## Get in touch 📬
 
 [![Email](https://img.shields.io/badge/Email-thomas%40qoniqfx.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:thomas@qoniqfx.com)
-[![Discord](https://img.shields.io/badge/Discord-Profile-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/1346609447136399472)
-[![Community](https://img.shields.io/badge/Discord-Join_the_server-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/z4phSkEzTf)
 
-<a href="https://discord.com/users/1346609447136399472"><img src="https://lanyard.cnrad.dev/api/1346609447136399472?theme=dark" alt="Discord status"/></a>
